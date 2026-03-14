@@ -1,0 +1,8 @@
+.filter {
+  display: block;
+  margin: 0 auto 20px;
+  padding: 10px;
+  width: 320px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
